@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Glühweinhütte „Zum Elbstern“ · Harburger Weihnachtsmarkt</title>
+  <meta name="description" content="Seit 2009 auf dem Harburger Weihnachtsmarkt: Glühwein rot und weiß, Kinderpunsch, Heißer Apfel und Glühwein to go in der versiegelten Literflasche.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#0b1322">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/rathaus-1600.webp" imagesrcset="assets/img/rathaus-960.webp 960w, assets/img/rathaus-1600.webp 1600w, assets/img/rathaus-2400.webp 2400w" imagesizes="100vw">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Zum Elbstern – zur Startseite">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <use href="#logo-star"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-kicker">Glühweinhütte</span>
+        <span class="brand-name">Zum Elbstern</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="#karte">Karte</a></li>
+        <li><a href="#tasse">Tasse 2026</a></li>
+        <li><a href="#aktuelles">Aktuelles</a></li>
+        <li><a href="#zeiten">Öffnungszeiten</a></li>
+        <li><a href="#bewertungen">Bewertungen</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-status" data-status aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text" data-status-text>Öffnungszeiten</span>
+    </div>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+      <span class="sr-only">Menü öffnen</span>
+      <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+  <nav aria-label="Mobile Navigation">
+    <ol>
+      <li><a href="#karte"><span>01</span>Karte &amp; Preise</a></li>
+      <li><a href="#tasse"><span>02</span>Sammeltasse 2026</a></li>
+      <li><a href="#aktuelles"><span>03</span>Aktuelles</a></li>
+      <li><a href="#zeiten"><span>04</span>Öffnungszeiten</a></li>
+      <li><a href="#bewertungen"><span>05</span>Bewertungen</a></li>
+    </ol>
+  </nav>
+  <p class="mobile-menu-foot">Harburger Rathausplatz · 21073 Hamburg</p>
+</div>
+
+<main id="main">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top" aria-label="Willkommen">
+  <div class="hero-media" data-parallax="0.25">
+    <picture>
+      <source type="image/webp" srcset="assets/img/rathaus-960.webp 960w, assets/img/rathaus-1600.webp 1600w, assets/img/rathaus-2400.webp 2400w" sizes="100vw">
+      <img src="assets/img/rathaus-1600.jpg" srcset="assets/img/rathaus-960.jpg 960w, assets/img/rathaus-1600.jpg 1600w, assets/img/rathaus-2400.jpg 2400w" sizes="100vw" alt="Das beleuchtete Harburger Rathaus mit Weihnachtsbaum und Marktständen am Abend" width="2400" height="1600" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <canvas class="hero-snow" data-snow aria-hidden="true"></canvas>
+
+  <div class="container hero-content">
+    <p class="eyebrow hero-eyebrow" data-hero-item>
+      <span class="eyebrow-line" aria-hidden="true"></span>
+      Harburger Weihnachtsmarkt · seit 2009
+    </p>
+    <h1 class="hero-title">
+      <span class="line"><span data-hero-line>Heißer Glühwein.</span></span>
+      <span class="line"><span data-hero-line>Gute Laune.</span></span>
+      <span class="line"><span data-hero-line><em>Ein bisschen Elbe</em> im Becher.</span></span>
+    </h1>
+    <div class="hero-actions" data-hero-item>
+      <a href="#karte" class="btn btn-primary">
+        Zur Karte
+        <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#zeiten" class="btn btn-ghost">Öffnungszeiten</a>
+    </div>
+  </div>
+
+  <div class="container hero-facts" data-hero-item>
+    <dl>
+      <div><dt>Wo</dt><dd>Harburger Rathausplatz</dd></div>
+      <div><dt>Heute</dt><dd data-today-hours>–</dd></div>
+      <div><dt>Neu</dt><dd>Glühwein to go, 1&nbsp;Liter</dd></div>
+    </dl>
+    <a href="#ueber-uns" class="scroll-cue" aria-label="Weiter nach unten">
+      <span class="scroll-cue-track" aria-hidden="true"><span></span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== TICKER ===================== -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Glühwein rot</span><i>✦</i><span>Glühwein weiß</span><i>✦</i><span>mit Schuss</span><i>✦</i><span>Kinderpunsch</span><i>✦</i><span>Heißer Apfel</span><i>✦</i><span>Sammeltasse 2026</span><i>✦</i><span>Glühwein to go</span><i>✦</i>
+    <span>Glühwein rot</span><i>✦</i><span>Glühwein weiß</span><i>✦</i><span>mit Schuss</span><i>✦</i><span>Kinderpunsch</span><i>✦</i><span>Heißer Apfel</span><i>✦</i><span>Sammeltasse 2026</span><i>✦</i><span>Glühwein to go</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ===================== ÜBER UNS ===================== -->
+<section class="section about" id="ueber-uns">
+  <div class="container about-grid">
+    <div class="about-copy">
+      <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span>Über uns</p>
+      <h2 class="section-title" data-reveal>Ein kleiner Familien&shy;betrieb aus Harburg.</h2>
+      <div class="about-text" data-reveal>
+        <p>Jedes Jahr im November bauen wir unsere Hütte auf dem Rathausplatz auf, und jedes Jahr freuen wir uns auf euch: auf Stammgäste, Kollegenrunden und alle, die sich nach Feierabend kurz aufwärmen wollen.</p>
+        <p>Unser Glühwein kommt nicht aus dem Kanister. Wir setzen ihn jeden Morgen selbst an, mit Orangen, Zimt, Nelken und Sternanis, und lassen ihn langsam ziehen. Das schmeckt man.</p>
+      </div>
+      <ul class="stats" data-reveal-group>
+        <li data-reveal><span class="stat-num" data-count="18">18</span><span class="stat-label">Saisons auf dem<br>Rathausplatz</span></li>
+        <li data-reveal><span class="stat-num" data-count="4">4</span><span class="stat-label">heiße Sorten<br>aus dem Kessel</span></li>
+        <li data-reveal><span class="stat-num">1<span class="stat-unit">Liter</span></span><span class="stat-label">Glühwein to go,<br>original versiegelt</span></li>
+      </ul>
+    </div>
+    <figure class="about-figure" data-reveal="clip">
+      <div class="about-figure-inner" data-parallax="-0.08">
+        <picture>
+          <source type="image/webp" srcset="assets/img/huette-960.webp 960w, assets/img/huette-1600.webp 1600w" sizes="(min-width: 900px) 46vw, 100vw">
+          <img src="assets/img/huette-960.jpg" srcset="assets/img/huette-960.jpg 960w, assets/img/huette-1600.jpg 1600w" sizes="(min-width: 900px) 46vw, 100vw" alt="Rote Holzhütte mit Lichterketten und Tannengirlande" width="1600" height="1173" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <figcaption>Unsere Hütte. Rot, warm, unverwechselbar.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== KARTE ===================== -->
+<section class="section menu" id="karte">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span>Karte &amp; Preise</p>
+      <h2 class="section-title" data-reveal>Was in den Becher kommt.</h2>
+      <p class="section-lead" data-reveal>Alle Heißgetränke im 0,2-Liter-Becher. Für Kinder gibt es Punsch ohne Alkohol, für alle anderen gern auch mit Schuss.</p>
+    </header>
+
+    <div class="menu-grid">
+      <div class="menu-list" data-reveal>
+        <h3 class="menu-cat">Aus dem Kessel</h3>
+        <ul>
+          <li class="menu-item">
+            <span class="mi-name">Glühwein rot <small>0,2 l</small></span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">4,00 €</span>
+            <span class="mi-desc">Unser Klassiker. Kräftiger Rotwein, Orange, Zimt, Nelke.</span>
+          </li>
+          <li class="menu-item">
+            <span class="mi-name">Glühwein weiß <small>0,2 l</small></span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">4,00 €</span>
+            <span class="mi-desc">Heller und fruchtiger, mit Apfel und Vanille.</span>
+          </li>
+          <li class="menu-item">
+            <span class="mi-name">mit Schuss</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">+ 1,00 €</span>
+            <span class="mi-desc">Amaretto oder Rum, ganz wie ihr mögt.</span>
+          </li>
+          <li class="menu-item">
+            <span class="mi-name">Kinderpunsch <small>0,2 l</small></span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">3,50 €</span>
+            <span class="mi-desc">Ohne Alkohol, mit Kirsche und Orange.</span>
+          </li>
+          <li class="menu-item">
+            <span class="mi-name">Heißer Apfel <small>0,2 l</small></span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">3,50 €</span>
+            <span class="mi-desc">Naturtrüber Apfelsaft mit Zimtstange.</span>
+          </li>
+        </ul>
+        <h3 class="menu-cat">Zum Mitnehmen</h3>
+        <ul>
+          <li class="menu-item">
+            <span class="mi-name">Sammeltasse „Harburg 2026“</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">4,00 €</span>
+            <span class="mi-desc">Die Tasse gehört euch. <a href="#tasse" class="text-link">Zur Tasse</a></span>
+          </li>
+        </ul>
+      </div>
+
+      <article class="togo-card" data-reveal>
+        <div class="togo-visual" aria-hidden="true">
+          <picture>
+            <source type="image/webp" srcset="assets/img/flasche-960.webp 960w, assets/img/flasche-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 480px">
+            <img class="togo-photo" src="assets/img/flasche-960.jpg" srcset="assets/img/flasche-960.jpg 960w, assets/img/flasche-1600.jpg 1600w" sizes="(max-width: 900px) 100vw, 480px" alt="" width="960" height="660" loading="lazy" decoding="async">
+          </picture>
+          <div class="togo-seal" data-seal>
+            <svg viewBox="0 0 120 120"><use href="#seal"/></svg>
+          </div>
+        </div>
+        <div class="togo-body">
+          <p class="togo-badge">Neu in dieser Saison</p>
+          <h3 class="togo-title">Glühwein to go</h3>
+          <p class="togo-meta">1,0 Liter · original versiegelt</p>
+          <p class="togo-price">12,50 €</p>
+          <p class="togo-text">Unseren Glühwein to go füllen wir selbst ab und verschließen jede Flasche mit dem Elbstern-Siegel. So kommt er bei euch zu Hause genau so an, wie er bei uns aus dem Kessel kommt.</p>
+          <p class="togo-hint">Einfach im Topf erwärmen, nicht kochen lassen.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TASSE ===================== -->
+<section class="section mug" id="tasse">
+  <div class="mug-sky" aria-hidden="true"></div>
+  <div class="container mug-grid">
+    <div class="mug-stage" data-tilt aria-hidden="true">
+      <div class="mug-glow"></div>
+      <div class="mug-steam">
+        <svg viewBox="0 0 160 140">
+          <path class="steam-path s1" d="M50 135c-14-18 14-30 0-50s14-32 0-52"/>
+          <path class="steam-path s2" d="M80 135c-14-18 14-30 0-50s14-32 0-60"/>
+          <path class="steam-path s3" d="M110 135c-14-18 14-30 0-50s14-32 0-48"/>
+        </svg>
+      </div>
+      <picture>
+        <source type="image/webp" srcset="assets/img/tasse-800.webp 800w, assets/img/tasse-1200.webp 1200w" sizes="(max-width: 900px) 90vw, 560px">
+        <img class="mug-img" src="assets/img/tasse-800.png" alt="" width="800" height="800" loading="lazy" decoding="async">
+      </picture>
+      <div class="mug-badge">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="badge-circle" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+          <text><textPath href="#badge-circle" startOffset="0">Limitiert · Nur solange der Vorrat reicht · Limitiert · Nur solange der Vorrat reicht ·</textPath></text>
+        </svg>
+        <span>2026</span>
+      </div>
+    </div>
+    <div class="mug-copy">
+      <p class="eyebrow eyebrow-light" data-reveal><span class="eyebrow-line" aria-hidden="true"></span>Sammeltasse 2026</p>
+      <h2 class="section-title" data-reveal>Die Tasse zum Mitnehmen.</h2>
+      <p class="section-lead" data-reveal>Dunkelrot, mit weißem Schriftzug „Harburg 2026“ und unserem Rathaus unter dem Sternenhimmel. Jedes Jahr ein neues Motiv, jedes Jahr nur eine kleine Auflage.</p>
+      <dl class="mug-specs" data-reveal>
+        <div><dt>Farbe</dt><dd>Dunkelrot, glasiert</dd></div>
+        <div><dt>Motiv</dt><dd>Rathaus unter Sternen</dd></div>
+        <div><dt>Inhalt</dt><dd>0,2 Liter (randvoll 0,25 Liter)</dd></div>
+        <div><dt>Preis</dt><dd>4,00 €</dd></div>
+      </dl>
+      <p class="mug-note" data-reveal>Limitiert, nur solange der Vorrat reicht.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AKTUELLES ===================== -->
+<section class="section news" id="aktuelles">
+  <div class="container">
+    <header class="section-head section-head-row">
+      <div>
+        <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span>Aktuelles</p>
+        <h2 class="section-title" data-reveal>Neues aus der Hütte.</h2>
+      </div>
+    </header>
+
+    <div class="news-grid">
+      <article class="news-card news-card-featured" data-reveal>
+        <div class="news-media news-media-cups">
+          <picture>
+            <source type="image/webp" srcset="assets/img/tassen-960.webp 960w, assets/img/tassen-1800.webp 1800w" sizes="(max-width: 900px) 100vw, 66vw">
+            <img src="assets/img/tassen-960.jpg" srcset="assets/img/tassen-960.jpg 960w, assets/img/tassen-1800.jpg 1800w" sizes="(max-width: 900px) 100vw, 66vw" alt="Vier Sammeltassen „Harburg 2026“ auf unserem Tresen" width="960" height="533" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="news-body">
+          <time datetime="2026-12-23">23. Dezember 2026</time>
+          <h3>Heute bis 21:30 geöffnet 🍷</h3>
+          <p>Letzter Abend vor Weihnachten! Wir sind heute bis 21:30 Uhr für euch da. Sammeltassen gibt es noch, aber nicht mehr viele. Wer noch eine will: lieber früh kommen.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-reveal>
+        <div class="news-media news-media-bottle">
+          <picture>
+            <source type="image/webp" srcset="assets/img/flasche-960.webp 960w, assets/img/flasche-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 33vw">
+            <img src="assets/img/flasche-960.jpg" srcset="assets/img/flasche-960.jpg 960w, assets/img/flasche-1600.jpg 1600w" sizes="(max-width: 900px) 100vw, 33vw" alt="Unser Glühwein to go in der Literflasche, daneben die Sammeltasse" width="960" height="660" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="news-body">
+          <time datetime="2026-12-05">5. Dezember 2026</time>
+          <h3>Neu: Glühwein to go</h3>
+          <p>Ab sofort gibt es unseren Glühwein auch für zu Hause: in der Literflasche, frisch abgefüllt und mit unserem Siegel verschlossen.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-reveal>
+        <div class="news-media">
+          <picture>
+            <source type="image/webp" srcset="assets/img/huette-960.webp">
+            <img src="assets/img/huette-960.jpg" alt="Unsere rote Hütte mit Lichterketten" width="960" height="704" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="news-body">
+          <time datetime="2026-11-23">23. November 2026</time>
+          <h3>Wir sind zurück!</h3>
+          <p>Die Hütte steht, der Kessel ist warm. Zum 18. Mal sind wir auf dem Harburger Weihnachtsmarkt. Schön, euch wiederzusehen.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ÖFFNUNGSZEITEN ===================== -->
+<section class="section hours" id="zeiten">
+  <div class="container hours-grid">
+    <div class="hours-copy">
+      <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span>Öffnungszeiten</p>
+      <h2 class="section-title" data-reveal>Wann der Kessel warm ist.</h2>
+      <div class="live-status" data-reveal data-status-block>
+        <span class="status-dot" aria-hidden="true"></span>
+        <span data-status-long>Öffnungszeiten werden geladen …</span>
+      </div>
+      <address class="location" data-reveal>
+        <strong>Harburger Weihnachtsmarkt</strong><br>
+        Harburger Rathausplatz<br>
+        21073 Hamburg
+        <span class="location-hint">S Harburg Rathaus, 3 Minuten zu Fuß</span>
+      </address>
+      <a class="btn btn-dark" href="https://www.openstreetmap.org/?mlat=53.4606&amp;mlon=9.9837#map=17/53.4606/9.9837" target="_blank" rel="noopener noreferrer" data-reveal>
+        Route planen
+        <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+
+    <div class="hours-panel" data-reveal>
+      <table class="hours-table">
+        <caption class="sr-only">Reguläre Öffnungszeiten</caption>
+        <tbody>
+          <tr data-day="1"><th scope="row">Montag</th><td>12:00 – 21:00</td></tr>
+          <tr data-day="2"><th scope="row">Dienstag</th><td>12:00 – 21:00</td></tr>
+          <tr data-day="3"><th scope="row">Mittwoch</th><td>12:00 – 21:00</td></tr>
+          <tr data-day="4"><th scope="row">Donnerstag</th><td>12:00 – 21:00</td></tr>
+          <tr data-day="5"><th scope="row">Freitag</th><td>12:00 – 21:00</td></tr>
+          <tr data-day="6"><th scope="row">Samstag</th><td>11:00 – 21:30</td></tr>
+          <tr data-day="0"><th scope="row">Sonntag</th><td>11:00 – 21:30</td></tr>
+        </tbody>
+      </table>
+      <div class="hours-special">
+        <h3>Besondere Tage</h3>
+        <ul>
+          <li><span>23.12.</span><span>11:00 – 21:30</span></li>
+          <li><span>24.12.</span><span>geschlossen. Frohe Weihnachten!</span></li>
+          <li><span>25. + 26.12.</span><span>geschlossen</span></li>
+          <li><span>27. – 30.12.</span><span>wieder für euch da</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BEWERTUNGEN ===================== -->
+<section class="section reviews" id="bewertungen">
+  <div class="container">
+    <header class="section-head section-head-row">
+      <div>
+        <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span>Bewertungen</p>
+        <h2 class="section-title" data-reveal>Was unsere Gäste sagen.</h2>
+      </div>
+      <div class="rating-summary" data-reveal>
+        <span class="rating-big">4,7</span>
+        <span class="stars" style="--rating: 4.7" aria-label="4,7 von 5 Sternen"></span>
+        <span class="rating-count">aus 286 Bewertungen</span>
+      </div>
+    </header>
+
+    <ul class="review-grid">
+      <li class="review" data-reveal>
+        <div class="review-head">
+          <span class="avatar" style="--hue: 12" aria-hidden="true">S</span>
+          <div><p class="review-name">Steffi R.</p><p class="review-date">19.12.2026</p></div>
+          <span class="stars stars-sm" style="--rating: 5" aria-label="5 von 5 Sternen"></span>
+        </div>
+        <p class="review-text">Bester Glühwein in Harburg, und die Tasse ist dieses Jahr richtig schön!</p>
+      </li>
+      <li class="review" data-reveal>
+        <div class="review-head">
+          <span class="avatar" style="--hue: 205" aria-hidden="true">K</span>
+          <div><p class="review-name">Kai M.</p><p class="review-date">17.12.2026</p></div>
+          <span class="stars stars-sm" style="--rating: 5" aria-label="5 von 5 Sternen"></span>
+        </div>
+        <p class="review-text">Super nettes Team, auch wenn's voll ist. Die Literflasche für zu Hause ist top.</p>
+      </li>
+      <li class="review" data-reveal>
+        <div class="review-head">
+          <span class="avatar" style="--hue: 150" aria-hidden="true">L</span>
+          <div><p class="review-name">Lena &amp; Jonas</p><p class="review-date">14.12.2026</p></div>
+          <span class="stars stars-sm" style="--rating: 4" aria-label="4 von 5 Sternen"></span>
+        </div>
+        <p class="review-text">Lecker, nur die Schlange war lang. Lohnt sich aber.</p>
+      </li>
+      <li class="review" data-reveal>
+        <div class="review-head">
+          <span class="avatar" style="--hue: 40" aria-hidden="true">Ö</span>
+          <div><p class="review-name">Familie Özdemir</p><p class="review-date">08.12.2026</p></div>
+          <span class="stars stars-sm" style="--rating: 5" aria-label="5 von 5 Sternen"></span>
+        </div>
+        <p class="review-text">Kinderpunsch für die Kleinen, Glühwein für uns: perfekt.</p>
+      </li>
+      <li class="review" data-reveal>
+        <div class="review-head">
+          <span class="avatar avatar-plain" aria-hidden="true">m</span>
+          <div><p class="review-name">monophobic_lars</p><p class="review-date">20.12.2026</p></div>
+          <span class="stars stars-sm" style="--rating: 1" aria-label="1 von 5 Sternen"></span>
+        </div>
+        <p class="review-text">Glühwein ist auch nur Weihnachtsterror. Alle tun besinnlich und kaufen sich dumm und dämlich.</p>
+        <div class="review-reply">
+          <p class="review-reply-head">Antwort vom Elbstern-Team</p>
+          <p>Schade, dass es dir bei uns nicht gefallen hat. Vielleicht klappt's beim nächsten Mal mit einem Kinderpunsch. Frohe Weihnachten trotzdem!</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <svg class="brand-mark brand-mark-lg" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo-star"/></svg>
+      <p class="footer-claim">Wir sehen uns<br><em>am Rathausplatz.</em></p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>Hier findet ihr uns</h4>
+        <p><span class="nowrap">Glühweinhütte „Zum Elbstern“</span><br>Harburger Weihnachtsmarkt<br>Harburger Rathausplatz<br>21073 Hamburg</p>
+      </div>
+      <div>
+        <h4>Öffnungszeiten</h4>
+        <p>Mo – Fr 12:00 – 21:00<br>Sa – So 11:00 – 21:30<br>24. – 26.12. geschlossen</p>
+      </div>
+      <div>
+        <h4>Seite</h4>
+        <ul class="footer-links">
+          <li><a href="#karte">Karte &amp; Preise</a></li>
+          <li><a href="#tasse">Sammeltasse 2026</a></li>
+          <li><a href="#aktuelles">Aktuelles</a></li>
+          <li><button type="button" data-dialog-open="impressum">Impressum</button></li>
+          <li><button type="button" data-dialog-open="datenschutz">Datenschutz</button></li>
+          <li><button type="button" data-dialog-open="bildnachweis">Bildnachweis</button></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Glühweinhütte „Zum Elbstern“</p>
+    <p class="footer-fiction">Fiktiver Stand. Diese Seite ist Teil eines privaten Rätselspiels und wurde von Max eigens für dieses Spiel erstellt.</p>
+    <a href="#top" class="to-top">Nach oben <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+</footer>
+
+<!-- ===================== DIALOGE ===================== -->
+<dialog class="dialog" id="impressum" aria-labelledby="impressum-title">
+  <div class="dialog-inner">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="Schließen">×</button>
+    <h2 id="impressum-title">Impressum</h2>
+    <p>Die Glühweinhütte „Zum Elbstern“ ist frei erfunden. Diese Website gehört zu einem privaten Rätselspiel. Es gibt keinen Betreiber, keinen Verkauf und keine Bestellmöglichkeit.</p>
+    <p>Ähnlichkeiten mit echten Ständen auf dem Harburger Weihnachtsmarkt sind nicht beabsichtigt.</p>
+  </div>
+</dialog>
+<dialog class="dialog" id="datenschutz" aria-labelledby="datenschutz-title">
+  <div class="dialog-inner">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="Schließen">×</button>
+    <h2 id="datenschutz-title">Datenschutz</h2>
+    <p>Diese Seite setzt keine Cookies, nutzt kein Tracking und lädt keine Inhalte von Drittanbietern. Schriften und Bilder liegen direkt auf dieser Seite.</p>
+    <p>Der Link „Route planen“ führt zu OpenStreetMap. Erst wenn ihr ihn anklickt, verlasst ihr diese Seite.</p>
+  </div>
+</dialog>
+<dialog class="dialog" id="bildnachweis" aria-labelledby="bildnachweis-title">
+  <div class="dialog-inner">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="Schließen">×</button>
+    <h2 id="bildnachweis-title">Bildnachweis</h2>
+    <ul class="credits">
+      <li><strong>Harburger Rathaus zur Weihnachtszeit:</strong> Kai Borgeest, <a href="https://commons.wikimedia.org/wiki/File:Hamburg_Harburg_Town_Hall_Christmas.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Farben leicht angepasst.</li>
+      <li><strong>Rote Holzhütte:</strong> Emma7stern, <a href="https://commons.wikimedia.org/wiki/File:Gl%C3%BChweinstand-ottensen.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, Lizenz <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. Zugeschnitten und Farben angepasst, Bearbeitung unter derselben Lizenz.</li>
+      <li>Produktfotos (Sammeltasse, Glühwein to go) sowie Siegel und Logo: eigene Arbeiten.</li>
+    </ul>
+  </div>
+</dialog>
+
+<!-- ===================== SVG SPRITES ===================== -->
+<svg class="sprites" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Logo: Stern über Elbwellen -->
+    <symbol id="logo-star" viewBox="0 0 48 48">
+      <path d="M24 3.5l3.1 10.1 10.4-3.3-6.1 9 8.6 6.6-10.8.4L28 37l-4-10-4 10-1.2-10.7-10.8-.4 8.6-6.6-6.1-9 10.4 3.3z" fill="currentColor"/>
+      <path d="M6 40.5c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2 3 2 6 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M10 45c2.5 0 2.5-1.6 5-1.6s2.5 1.6 5 1.6 2.5-1.6 5-1.6 2.5 1.6 5 1.6 2.5-1.6 5-1.6 2.5 1.6 3 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+
+    <!-- Rathaus-Silhouette (für die Tasse) -->
+    <symbol id="rathaus-line" viewBox="0 0 120 60">
+      <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M4 58h112"/>
+        <path d="M10 58V34h30v24M80 58V34h30v24"/>
+        <path d="M40 58V30l6-6V18l7-5h14l7 5v6l6 6v28"/>
+        <path d="M53 13l7-9 7 9"/>
+        <path d="M60 4V1"/>
+        <path d="M10 34l5-6h20l5 6M80 34l5-6h20l5 6"/>
+        <path d="M54 58V46a6 6 0 0 1 12 0v12"/>
+        <path d="M47 34h4v6h-4zM69 34h4v6h-4zM57 22h6v6h-6zM16 40h4v6h-4zM26 40h4v6h-4zM90 40h4v6h-4zM100 40h4v6h-4z"/>
+      </g>
+    </symbol>
+
+
+
+
+    <!-- Siegel -->
+    <symbol id="seal" viewBox="0 0 120 120">
+      <defs><path id="seal-ring" d="M60,60 m-41,0 a41,41 0 1,1 82,0 a41,41 0 1,1 -82,0"/></defs>
+      <path d="M60 4l7 6.5 9.4-1.8 3.7 8.8 9 3.2-.5 9.6 7.2 6.4-3.9 8.8 3.9 8.8-7.2 6.4.5 9.6-9 3.2-3.7 8.8-9.4-1.8L60 116l-7-6.5-9.4 1.8-3.7-8.8-9-3.2.5-9.6-7.2-6.4 3.9-8.8-3.9-8.8 7.2-6.4-.5-9.6 9-3.2 3.7-8.8 9.4 1.8z" fill="#7a1622"/>
+      <circle cx="60" cy="60" r="47" fill="none" stroke="#e6c46e" stroke-width="1" stroke-dasharray="2 3"/>
+      <text font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="700" letter-spacing="2.4" fill="#f6eedf"><textPath href="#seal-ring" startOffset="0">ORIGINAL VERSIEGELT · ELBSTERN ·</textPath></text>
+      <use href="#logo-star" x="44" y="42" width="32" height="32" color="#e6c46e"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
